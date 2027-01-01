@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <!-- Document metadata and responsive viewport setup -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Form Validation</title>
+  <!-- External stylesheet -->
+  <link rel="stylesheet" href="form.css">
+</head>
+<body>
+  <!-- Centered registration card -->
+  <div class="form-container">
+    <h2>Register</h2>
+    <!-- novalidate lets JavaScript handle custom validation messages -->
+    <form id="registerForm" novalidate>
+      <!-- Name field -->
+      <div class="form-group">
+        <label for="name">Name</label>
+        <input type="text" id="name" required>
+        <span class="error" id="nameError"></span>
+      </div>
+
+      <!-- Email field -->
+      <div class="form-group">
+        <label for="email">Email</label>
+        <input type="email" id="email" required>
+        <span class="error" id="emailError"></span>
+      </div>
+
+      <!-- Password field with live strength indicator -->
+      <div class="form-group">
+        <label for="password">Password</label>
+        <input type="password" id="password" required>
+        <span id="passwordStrength"></span>
+        <span class="error" id="passwordError"></span>
+      </div>
+
+      <!-- Submit button and status message -->
+      <button type="submit">Submit</button>
+      <p id="successMessage"></p>
+    </form>
+  </div>
+
+  <!-- External validation script -->
+  <script src="form.js"></script>
+</body>
+</html>

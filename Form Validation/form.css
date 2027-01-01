@@ -1,0 +1,122 @@
+/* Full-viewport subtle gradient backdrop and centering */
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #eef2f7 0%, #dde5f0 100%);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  margin: 0;
+}
+
+/* Elevated card container with soft layered shadows */
+.form-container {
+  background: #ffffff;
+  padding: 28px 32px;
+  border-radius: 12px;
+  border: 1px solid rgba(255, 255, 255, 0.8);
+  box-shadow:
+    0 10px 25px rgba(15, 23, 42, 0.08),
+    0 2px 6px rgba(15, 23, 42, 0.04);
+  width: 100%;
+  max-width: 360px;
+}
+
+/* Card heading */
+h2 {
+  margin-top: 0;
+  text-align: center;
+  color: #1e293b;
+}
+
+/* Spacing between form fields */
+.form-group {
+  margin-bottom: 16px;
+}
+
+/* Field labels */
+label {
+  display: block;
+  margin-bottom: 6px;
+  font-weight: bold;
+  color: #334155;
+  font-size: 14px;
+}
+
+/* Input styling with subtle inner depth */
+input {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 6px;
+  background: #f8fafc;
+  box-sizing: border-box;
+  font-size: 14px;
+  box-shadow: inset 0 1px 2px rgba(15, 23, 42, 0.04);
+  transition: border-color 0.2s, box-shadow 0.2s, background 0.2s;
+}
+
+/* Focus ring and surface highlight */
+input:focus {
+  outline: none;
+  background: #ffffff;
+  border-color: #3b82f6;
+  box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.15);
+}
+
+/* Validation error messages */
+.error {
+  color: #dc2626;
+  font-size: 12px;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Password strength states */
+.weak {
+  color: #dc2626;
+  font-weight: bold;
+  font-size: 13px;
+  margin-top: 4px;
+  display: block;
+}
+
+.strong {
+  color: #16a34a;
+  font-weight: bold;
+  font-size: 13px;
+  margin-top: 4px;
+  display: block;
+}
+
+/* Primary submit button */
+button {
+  width: 100%;
+  padding: 11px;
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  border-radius: 6px;
+  font-size: 15px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 0 4px 10px rgba(37, 99, 235, 0.2);
+  transition: background 0.2s, box-shadow 0.2s, transform 0.1s;
+}
+
+button:hover {
+  background: #1d4ed8;
+  box-shadow: 0 6px 14px rgba(37, 99, 235, 0.28);
+}
+
+button:active {
+  transform: translateY(1px);
+}
+
+/* Submission confirmation text */
+#successMessage {
+  color: #16a34a;
+  text-align: center;
+  margin-top: 12px;
+  font-weight: bold;
+}
